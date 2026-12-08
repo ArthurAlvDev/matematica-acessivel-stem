@@ -5,7 +5,7 @@ A versão publicada aparece no rodapé do site.
 
 ## V 1.001.008 — Claude (Projeto Claude, 008) — 2026-12-08
 
-- Botões de compartilhar antes do rodapé: WhatsApp, Telegram, X, Facebook, LinkedIn, e-mail e copiar link. No celular aparece "Instagram e outros apps…", que abre o menu do aparelho (o Instagram não tem link de compartilhar na web). Rótulos em PT/EN/ES conforme o idioma da página. Arquivos `src/olac-share.js` e `src/olac-share.css`, sem script de terceiros (CSP igual).
+- Botões de compartilhar antes do rodapé: só com ícones (WhatsApp, Telegram, X, Facebook, LinkedIn, Instagram, e-mail, copiar link e, no celular, "mais opções"), com o nome no `aria-label` e no `title`. O Instagram não tem link de compartilhar na web: o botão dele copia o link e abre o menu do celular ou o instagram.com. Ícones: Simple Icons (CC0) e Lucide (ISC). Rótulos em PT/EN/ES conforme o idioma da página. Arquivos `src/olac-share.js` e `src/olac-share.css`, sem script de terceiros (CSP igual).
 - SEO: imagem de compartilhamento 1200x630 (`og-image.jpg`) com `og:image`, `twitter:image` e cartão grande, para o link aparecer com imagem no WhatsApp, X, Facebook e LinkedIn.
 - `AGENTES.md`: linhas dos códigos 007 e 008.
 

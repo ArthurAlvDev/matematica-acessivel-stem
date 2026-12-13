@@ -19,6 +19,7 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23113a5c'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='18' fill='%23fff' text-anchor='middle'%3E%E2%88%9A%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="src/styles.css">
   <link rel="stylesheet" href="src/olac-share.css">
+  <script src="src/olac-theme.js" data-key="ea_theme"></script>
   <script defer src="src/latex.js"></script>
   <script defer src="src/mathml.js"></script>
   <script defer src="src/sheet.js"></script>
@@ -37,7 +38,10 @@
         <p class="tagline">LaTeX → MathML semântico, com leitura em voz e folha STEM acessível</p>
       </div>
     </div>
-    <span class="privacy">100% local · nada é enviado</span>
+    <div class="topbar-side">
+      <span class="privacy">100% local · nada é enviado</span>
+      <div data-olac-theme></div>
+    </div>
   </header>
 
   <main id="main">
@@ -116,7 +120,7 @@
   <footer>
     <p>Feito para professores, estudantes e equipes que produzem material STEM acessível.</p>
     <p class="muted small">Made by OlacDev · <a href="https://olacdev.com/" rel="noopener">olacdev.com</a></p>
-    <p class="versao-site"><small>V 1.001.008</small></p>
+    <p class="versao-site"><small>V 1.002.008</small></p>
   </footer>
   <script defer src="/_vercel/insights/script.js"></script>
 </body>

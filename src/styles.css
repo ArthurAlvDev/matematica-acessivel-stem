@@ -16,7 +16,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #0d1420;
     --surface: #151f2e;
     --ink: #eef3fb;
@@ -31,6 +31,22 @@
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.35);
     --focus: #9dc4ff;
   }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0d1420;
+  --surface: #151f2e;
+  --ink: #eef3fb;
+  --ink-soft: #b0bcd0;
+  --line: #26344a;
+  --brand: #7fc0ff;
+  --brand-ink: #0d1420;
+  --accent: #63e0b4;
+  --error: #ff9c94;
+  --error-bg: #3a1a19;
+  --ok: #63e0b4;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.35);
+  --focus: #9dc4ff;
 }
 
 *,
@@ -265,3 +281,6 @@ footer p { margin: 0.2rem 0; }
   body { background: #fff; color: #000; }
   .card { box-shadow: none; border-color: #bbb; break-inside: avoid; }
 }
+
+.topbar-side { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+@media (max-width: 640px) { .topbar-side { align-items: flex-start; } }

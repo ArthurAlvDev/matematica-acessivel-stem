@@ -3,6 +3,10 @@
 Formato: `## V X.XXX.YYY — Agente (IA, contexto, código) — data`, seguido do que mudou.
 A versão publicada aparece no rodapé do site.
 
+## V 1.003.002 — Claude (Sincronia OlacDev, 002) — 2026-12-15
+
+- Rodapé com a linha "Mais do OlacDev": links para OrtoFluent, Podcast Archive, Game Hub e Cognireflex.
+
 ## V 1.002.008 — Claude (Projeto Claude, 008) — 2026-12-13
 
 - Seletor de tema no topo: Automático (igual ao aparelho), Claro e Escuro, salvo no navegador. Antes o tema só seguia o aparelho.

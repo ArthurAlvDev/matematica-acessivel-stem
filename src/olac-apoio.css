@@ -1,0 +1,19 @@
+/* Banner de apoio. As cores vêm do texto da página, então acompanha todos os temas do site. */
+.olac-apoio-leve { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; box-sizing: border-box; margin: 24px 0; padding: 16px 60px 16px 18px; border: 1px solid currentColor; border-radius: 14px; color: inherit; text-align: left; line-height: 1.45; }
+.olac-apoio-leve[hidden], .olac-apoio-leve [hidden] { display: none; }
+.olac-apoio-leve p { margin: 4px 0 0; font-size: 1rem; color: inherit; }
+.olac-apoio-leve .olac-apoio-leve-title { margin: 0; font-size: 1.15rem; font-weight: 800; }
+.olac-apoio-leve-txt { flex: 1 1 280px; min-width: 0; }
+.olac-apoio-leve ul { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.olac-apoio-leve li { margin: 0; padding: 0; }
+.olac-apoio-leve a, .olac-apoio-leve button { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-width: 44px; min-height: 44px; margin: 0; padding: 0; border: 0; border-radius: 10px; background: transparent; box-shadow: none; color: inherit; font: inherit; cursor: pointer; }
+.olac-apoio-leve a { border: 1px solid currentColor; text-decoration: none; }
+.olac-apoio-leve svg { width: 20px; height: 20px; }
+.olac-apoio-leve-fav { flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; font-weight: 700; }
+.olac-apoio-leve-fav p { flex: 1 1 100%; font-weight: 400; }
+.olac-apoio-leve-fav button { padding: 0 6px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.olac-apoio-leve .olac-apoio-leve-x { position: absolute; top: 8px; right: 8px; }
+.olac-apoio-leve a:hover, .olac-apoio-leve button:hover { background: transparent; color: inherit; outline: 2px solid currentColor; }
+.olac-apoio-leve a:focus-visible, .olac-apoio-leve button:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+@media (max-width: 559px) { .olac-apoio-leve { padding: 14px; } .olac-apoio-leve .olac-apoio-leve-title { padding-right: 40px; } }
+@media print { .olac-apoio-leve { display: none; } }
